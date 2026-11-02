@@ -123,7 +123,7 @@ final class MultitouchLibrary {
         )
     }
 
-    private static func openFramework() -> UnsafeMutableRawPointer? {
+    static func openFramework() -> UnsafeMutableRawPointer? {
         let candidates = [
             "/System/Library/PrivateFrameworks/MultitouchSupport.framework/MultitouchSupport",
             "/System/Library/PrivateFrameworks/MultitouchSupport.framework/Versions/A/MultitouchSupport",

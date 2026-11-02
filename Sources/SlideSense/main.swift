@@ -19,6 +19,12 @@ if let index = CommandLine.arguments.firstIndex(of: "--record-touches") {
     exit(0)
 }
 
+// Fires every trackpad motor waveform so the haptic strengths can be compared.
+if CommandLine.arguments.contains("--test-haptics") {
+    Haptics.demo()
+    exit(0)
+}
+
 if CommandLine.arguments.contains("--diagnose") {
     Diagnostics.printReport()
     exit(0)
