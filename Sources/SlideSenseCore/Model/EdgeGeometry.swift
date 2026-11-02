@@ -25,7 +25,7 @@ public struct EdgeGeometry: Sendable {
     /// Size of the top-right corner used for Quick Mute.
     public var cornerSize: Double
 
-    public init(edgeWidth: Double = 0.18, bottomQuarterOnly: Bool = false, cornerSize: Double = 0.16) {
+    public init(edgeWidth: Double = 0.12, bottomQuarterOnly: Bool = false, cornerSize: Double = 0.16) {
         self.edgeWidth = min(max(edgeWidth, 0.05), 0.45)
         self.bottomQuarterOnly = bottomQuarterOnly
         self.cornerSize = cornerSize

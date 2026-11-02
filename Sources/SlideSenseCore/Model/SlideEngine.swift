@@ -5,7 +5,7 @@ import Foundation
 public struct EngineConfiguration: Equatable, Sendable {
     public var leftEdge: EdgeAction = .brightness
     public var rightEdge: EdgeAction = .volume
-    public var edgeWidth: Double = 0.18
+    public var edgeWidth: Double = 0.12
     public var bottomQuarterOnly: Bool = false
     public var sensitivity: Double = 1.0
     public var currentBrightness: Double = 0.5

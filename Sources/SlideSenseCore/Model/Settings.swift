@@ -85,7 +85,7 @@ public struct Settings: Codable, Equatable, Sendable {
     public var leftEdge: EdgeAction = .brightness
     public var rightEdge: EdgeAction = .volume
     /// How far in from the edge, as a fraction of the trackpad width/height.
-    public var edgeWidth: Double = 0.18
+    public var edgeWidth: Double = 0.12
     /// Only react in the lower quarter of the left/right edges.
     public var bottomQuarterOnly: Bool = false
     /// Multiplies how far a slide has to travel to cover the full range.
